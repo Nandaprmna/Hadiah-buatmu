@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Gift for You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="laguUltah" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <div class="card">
+            <div class="photo-frame">
+                <img src="foto.jpg" alt="Foto Kenangan" class="profile-img">
+            </div>
+            
+            <h1 class="title">Selamat Ulang Tahun!</h1>
+            
+            <div class="puisi">
+                <p>"Di antara jutaan bintang, kamulah yang paling terang."</p>
+                <p>"Terima kasih telah hadir dan mewarnai duniaku."</p>
+            </div>
+
+            <button id="btnMain" onclick="mulaiSurprise()">Buka Hadiah ✨</button>
+
+            <div id="surprise" class="hidden">
+                <p class="pesan-tulus">
+                    Semoga di usia ini, langkahmu semakin ringan, senyummu semakin lebar, 
+                    dan segala doa yang kamu bisikkan di sujudmu segera dijawab oleh alam semesta. 
+                    I'm so proud of you! ❤️
+                </p>
+                <div class="balloons">🎈🎈🎈</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mulaiSurprise() {
+            var musik = document.getElementById("laguUltah");
+            var surpriseDiv = document.getElementById("surprise");
+            var btn = document.getElementById("btnMain");
+
+            // Memutar musik
+            musik.play();
+
+            // Menampilkan pesan rahasia
+            surpriseDiv.classList.remove("hidden");
+            surpriseDiv.classList.add("fade-in");
+
+            // Menghilangkan tombol setelah diklik
+            btn.style.display = "none";
+        }
+    </script>
+</body>
+</html>
